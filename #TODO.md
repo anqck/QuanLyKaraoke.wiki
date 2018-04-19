@@ -15,17 +15,21 @@
   + Thêm loại khách hàng  
 
 
+//THUÊ PHÒNG
 - Màn hình thuê phòng
   . Tiền trả trước
   . Giờ thuê phòng
 - Màn hình chuyển phòng, hủy phòng đang thuê
+
+//THANH TOÁN
 - Màn hình thanh toán
   . Hóa đơn
   . Dịch vụ sử dụng
   . Chi tiết các chi phí
   . ...
-- Màn hình tra cứu thanh toán
+- Màn hình tra cứu thanh toán, hóa đơn
 
+//DỊCH VỤ
 - Màn hình quản lý dịch vụ
   + Tra cứu
   + Thêm dịch vụ
